@@ -5,9 +5,6 @@ public class Main {
         MyList<Integer> firstList = new MyList<>();
         firstList.addFirst(5);
         firstList.deleteLast();
-        firstList.deleteFirst();
-        firstList.deleteFirst();
-        firstList.deleteFirst();
 
         firstList.printList();
     }
