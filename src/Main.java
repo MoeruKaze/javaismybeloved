@@ -9,6 +9,8 @@ public class Main {
         firstList.addLast(7);
         firstList.deleteLast();
         firstList.deleteFirst();
+        firstList.deleteFirst();
+        firstList.deleteFirst();
 
         firstList.printList();
     }
